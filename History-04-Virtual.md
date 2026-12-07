@@ -2012,11 +2012,103 @@ Note: **Jitsi is now enforcing a 95minute limit on free meetings.**
     Jerrad: `dies if EUID==0 and not --shoot-my-foot required`?
 
 
+
 ### New Releases
+
 
 * Perl-5.44.0 Released July 16th [perldelta](https://perldoc.perl.org/5.44.0/perldelta)
     * [P5P announcement](https://www.nntp.perl.org/group/perl.perl5.porters/2026/07/msg271063.html) 
     *
+
+
+## NOVEMBER 11th
+
+* Bill, Ricky, Jerrad
+
+Note: **Jitsi is now enforcing a 95minute limit on free meetings.** 
+
+(So we start 7.25)
+
+### Featured ...
+
+* [Data::Entropy](https://metacpan.org/release/RRWO/Data-Entropy-0.008/view/lib/Data/Entropy.pm#STATUS) **deprecated** [CVE-2026-18536](https://lists.security.metacpan.org/cve-announce/msg/42317754/); [&#x1F418; CPANSec RRWO](https://fosstodon.org/@rrwo@infosec.exchange/117020342662402877)
+
+
+### New Releases
+
+* [&#x1F418; ](https://fosstodon.org/@rrwo@infosec.exchange/117061114070193467) "Mutant Rob" Robert Rothenberg: I've uploaded a new version of [File::Rotate::Simple](https://metacpan.org/release/RRWO/File-Rotate-Simple-v0.4.2) to #CPAN.
+* Dancer 2 plugins by [`GEEKRUTH`](https://metacpan.org/author/GEEKRUTH) now on Codeberg (instead of GH or GL); & [ their TPRC 2026 D2:Pi:QuickORM lightning talk](https://www.youtube.com/watch?v=lABMzfEyasY) [`Dancer2::Plugin::QuickORM`](https://metacpan.org/pod/Dancer2::Plugin::QuickORM) which uses [`DBIx::QuickORM`](https://metacpan.org/pod/DBIx::QuickORM) ([via &#x1F418;](https://fosstodon.org/@demiguise@linuxrocks.online/116990194744953860))
+* [`File::Find::Rule`](https://metacpan.org/pod/File::Find::Rule)  (2025, but who knew?), alternative to File::Find ([via &#x1F418;](https://fosstodon.org/@pkw@snac.d34d.net/117238403340520752))
+* 
+### Noted
+
+From [#Perl Mastodon Fediverse](https://fosstodon.org/tags/Perl) [bookmarks](https://fosstodon.org/bookmarks)
+
+* [Terminal2Shell](https://terminal2shell.com/) aka TermGeddon — satyrical \^exploit\^ ![Term2Sh](images/Term2Sh.png)
+    - FAQ: `Why does it have a logo?`
+
+        > Every serious vulnerability needs a logo, a domain, and a name ending in a number followed by a noun. This one has all three, so it must be serious.
+
+* Dave Cross posts **Data Munging With Perl 2nd Ed** major milestone:![s_hero](images/s_hero.png)
+    `
+    > Ok. I've just uploaded the PDF of "Data Munging with Perl [2ed]" to KDP and ordered a proof copy. If that goes well, then I should just be in time to have copies available in time for the LPW (21 Nov).  
+    > Apologies to anyone who believed me when I promised it would be available about two years ago :-/  
+    - [**Book Page**](https://datamungingwithperl.com/) Flexi-priced Work-in-progress PDF with LeanPub [&#x1F418; Fedi](https://fosstodon.org/@leanpub@mastodon.social/117140993789168720)
+* `use less 'please';` [@n8foo &#x1F418; Fedi](https://fosstodon.org/@n8foo@macaw.social/117202290259317904) ⇒ [Core on CPAN](https://metacpan.org/pod/less)
+
+* [Regular expressions that work “everywhere”](https://www.johndcook.com/blog/2026/06/23/regex-everywhere/) _by consulting applied mathematician John D Cook_
+    - Comments [YC](https://news.ycombinator.com/item?id=48672232) & [lobste.rs](https://lobste.rs/s/mq245g/regular_expressions_work_everywhere)
+
+### Monthly <u>Perl Weekly</u> highlights
+
+_You're [subscribed](https://perlweekly.com/) or watching on [RSS](https://perlweekly.com/perlweekly.rss) or so-called 'social' media, right?_
+
+[Archive](https://perlweekly.com/archive/)  — [Calendar](https://perlweekly.com/events.html)
+
+I've cherry-picked some items above, but you might find something else of interest.
+
+* [798](https://perlweekly.com/archive/798.html)
+    * [Factoring integers in Perl, thirteen years later](https://blogs.perl.org/users/dana_jacobsen/2026/11/factoring-integers-in-perl-thirteen-years-later.html) Dana Jacobsen ⇒ [MerseeneForum announcement](https://www.mersenneforum.org/node/1129712#post1129712); [CPAN where next version using this improvement will appear soon?](https://metacpan.org/pod/Math::Prime::Util::GMP);
+    * [XS coverage for Perl](https://lnation.org/blog/xs-coverage-for-perl-introducing-devel-xscover), Rob Acock ⇒ [`Devel::XSCover`](https://metacpan.org/pod/Devel::XSCover).
+* [797](https://perlweekly.com/archive/797.html)
+    * [Punk: Perl MVC, compiled at boot](https://luma.com/o4k2uute) PW event next week, 11/16, re [Punk](https://lnation.org/punk)
+    * DDG dontates $25k to The Perl & Raku Foundation
+    * Stats::LikeR 
+    * RCE in CPAN (toxic tarball; would've been caught by Perl::Critic)
+    * Dancer 2 2.3.0
+* [796](https://perlweekly.com/archive/796.html)
+    * [PAGI spec raising minimum to Perl 5.24](https://dev.to/jjn1056/why-the-pagi-spec-is-moving-to-perl-524-58ne)
+* [795](https://perlweekly.com/archive/795.html)
+    * What is Randal Schwartz up to now? (he told _us_ directly last month!)
+    * Dave Cross: Modern Perl Tips
+    * Doom in Perl (_AI slop via Claude, alas_)
+    * [Underbar podcast], released #11, interview with Merijn Brand at Perl Toolchain Summit
+* [790](https://perlweekly.com/archive/790.html)
+    * Perl and CPANSec
+
+
+### Contributed Topics
+
+Ricky says: [**`Devel::Deprecate`**](https://metacpan.org/pod/Devel::Deprecate)
+is used by `Data::Entropy`
+
+
+
+Jerrad says:
+[http://toastytech.com/guis/indexwindows.html]
+in response to `Terminal2Shell` saying "All Windows versions ..." 3.0+ yes had a DOS box Command.com window; not visible for Win 1, 2 there; but editorial note, [BetaWiki](https://betawiki.net/wiki/Windows_2.x) and [WinWorld](https://winworldpc.com/product/windows-10/101) report that for Win 1.x, 2.x, 
+    > COMMAND.COM will only run in a window in DOS 3.3.
+(Win 2 will sorta work with MS-DOS 4 unofficially if lied to)
+so yes, 1 and 2 had dos-box terminal windows, just not shown in snapshots.
+
+Dilbert and XKCD both foresaw the problems of bad randomness, especially `4`.
+
+- [Random Nine](https://web.archive.org/web/20230305130159im_/https://assets.amuniversal.com/321a39e06d6401301d80001dd8b71c47)
+- [Random 4](https://www.explainxkcd.com/wiki/index.php/221:_Random_Number)
+
+And XKCD responded to the vulnerability caused by 4 by banning the integer between 2 and 4.
+`https://www.explainxkcd.com/wiki/index.php/3314:_Vulnerability`
+
 ------------------------
 
 

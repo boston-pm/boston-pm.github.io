@@ -1,6 +1,6 @@
 % Boston Perl Mongers  ![](./images/Logo.jpg){#logo .float_r width=30% }
 % 
-% 2025
+% 2026
 
 
 
@@ -50,7 +50,7 @@ Typically these are negotiated among interested folks on the Discuss mailing-lis
 
 * First two history two phases are recent-top reverse-chronological which was Wiki-update-friendly but history-unfriendly. That's a deferred TBD.
 * Our [Social Media](https://boston-pm.github.io/#social-media) had listed a bunch of things underutilized and little useful.
-    - **ACTION** — I've created new ![Mastodon](images/Mastodon.png){ height=20} Mastodon, ![Icon_Mobilizon](images/Icon_Mobilizon.png){ height=20} &#x1F4C5; 
+    - **ACTION** — I've created new socials (below) 
     - **NEXT**: I may create a BlueSky BostonPM presence as well. We've been invited to join [BostonOpen](https://bostonopen.dev) on Gabor's [ZulipChat server](https://osdc.zulipchat.com/#narrow/channel/406743-boston) for FLOSS communities, there are Boston and Perl channels there. We can discuss whether `BostonPM` should be a Topic under Boston channel or a new/sub channel or what.
     - **continuing:** The **PerlWeekly** [iCal calendar](https://perlweekly.com/perlweekly.ical) is importable into most personal calendars and semiautomagically includes our time now. (I'll tweak it to point usefully instead of MeetUp.)
 
@@ -64,7 +64,7 @@ Boston-PM has presence on the following socials -
     *We are **not** currently active on Xhitter. I'll likely lock it down, **not** delete.*
 * **Fediverse** 
     * <a rel="me" href="https://fosstodon.org/@Boston_PM">Mastodon</a>![icon](./images/Mastodon.png){#ms height=20 } `@Boston_PM@fosstodon.org` 
-    * Mobilizon ![Icon_Mobilizon](images/Icon_Mobilizon.png){#mo height=20}[&#x2139;&#xFE0F;](https://framablog.org/2022/11/08/mobilizon-v3-find-events-and-groups-throughout-the-fediverse/) [&#x1F4C5; calendar/events](https://mobilizon.us/search?search=Boston+Perl) [(past)](https://mobilizon.us/search?search=Boston+Perl&when=past&eventPage=1)
+    * Mobilizon ![Icon_Mobilizon](images/Icon_Mobilizon.png){#mo height=20}[&#x2139;&#xFE0F;](https://framablog.org/2022/11/08/mobilizon-v3-find-events-and-groups-throughout-the-fediverse/) [&#x1F4C5; calendar/events](https://mobilizon.us/search?search=Boston+Perl) [(past)](https://mobilizon.us/search?search=Boston+Perl&when=past&eventPage=1) (?**is it failing**?)
 * _BSKY too?_
 * [ZulipChat Boston Open](https://osdc.zulipchat.com/#narrow/channel/406743-boston)![icon](./images/zulip-chat-icon.png){#zc height=20 } Boston (BostonOpen.dev) and Perl channels
 * [Facebook Page](https://www.facebook.com/bostonpm/) + [Group](https://www.facebook.com/groups/131595281237) — underutilized; FMK?
@@ -99,31 +99,23 @@ _Previous meetings' minutes are recorded at the bottom of the [latest history fi
 
 If there's something you can or would want to talk about, please do volunteer - in person, on the mailing list, or privately to Bill. (Or something you'ld like discussed, I can add it to agenda.)
 
+## START AND DURATION
 
-## November 10th, 2026 — 7.30 pm EDT (UTC-5; &#127482;&#127480;) topic start 
-
-As we noticed last month, Jitsi has tightened the free meeting time limit to 95 minutes.
-
-I inadvertently did the right thing last month by failing to start the meeting early as I usually used to do!
+As of October 2026, Jitsi has tightened the free meeting time limit to 95 minutes.
 
 Going forward, unless I'm persuaded by others' experiments with other services or whatever,  I'll aim to start JITSI meeting at **7:25 pm ET** (**updated after vote**) which will put the automatic cut-off at 9:00PM, and rather than waiting to start "main topic" we'll do that as soon as possible. 
 
-We'll discuss whatever Perl, FLOSS topics, likely starting with July and August Perl news (that I planned for Sept or Oct and didn't use).
 
-[Mobilizon event](https://mobilizon.us/events/21698284-bb1a-411c-8d89-7f5aee70f10c) ![Icon_Mobilizon](images/Icon_Mobilizon.png){#mo height=20}[&#x1F4C5;] (includes Jit.si meeting link)
-[(list)](https://mobilizon.us/search?search=Boston+Perl)
-
-
-## December 16th — 7.30 pm EDT (UTC-5; &#127482;&#127480;) topic start 
+## December 15th — 7.30 pm EDT (UTC-5; &#127482;&#127480;) 
 
 
 We have an actual speaker and topic for December. **[JMAC (Jason McIntosh)](https://www.jmac.org/)**, a BostonPM expat iirc, has several ongoing neat Perl projects (a couple beyond what's on [CPAN](https://metacpan.org/author/JMAC)), one of which got busy again lately.  (More to follow.)
 
-**Second** Tuesday. 
+**THIRD** Tuesday this month (inadvertent miscalculation by the Maths major...). 
 
 
 
-If you can't run the Perl command below to get the secret anti-spam URL, reply and I'll send it to you ...
+If you can't run the Perl command below to get the secret anti-spam URL, reply and I'll send it to you.
 
 
 ------------
@@ -134,7 +126,7 @@ This is a JitSi meeting. The secure URL will be computed by this command (valid 
 perl -MDigest::SHA=sha1_hex -MPOSIX=strftime -le 'print strftime "%Y/%m/%d week %U", localtime; $date=strftime "Y%Y W%U", localtime; print $date; print  "https://meet.jit.si/BostonPM-".substr(sha1_hex("BostonPM".$date),0,12);'  
 
 ```
-(to avoid spammers, won't be posted on public social media; but usually is on the ![Icon_Mobilizon](images/Icon_Mobilizon.png){ height=20} Mobilizon &#x1F4C5; above; I may post on email list or this web-page **same-day only**.)
+(to avoid spammers, won't be posted on public social media; but usually is on the ![Icon_Mobilizon](images/Icon_Mobilizon.png){ height=20} Mobilizon &#x1F4C5; above, **when it's working?!**; I may post on email list or this web-page **same-day only**.)
 
 (See [Boilerplate](./index.html/#boilerplate) below for additional how-to etc.)
 
